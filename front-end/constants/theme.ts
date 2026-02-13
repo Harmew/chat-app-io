@@ -1,0 +1,73 @@
+import { scale, verticalScale } from "@/utils/styling";
+
+export const colors = {
+  primary: "#facc15",
+  primaryLight: "#fef08a",
+  primaryDark: "#eab308",
+  text: "#292524",
+  white: "#fff",
+  black: "#000",
+  rose: "#ef4444",
+  otherBubble: "#FFF1BF",
+  myBubble: "#FFE1CC",
+  green: "#16a34a",
+  neutral50: "#fafaf9",
+  neutral100: "#f5f5f4",
+  neutral200: "#e7e5e4",
+  neutral300: "#d6d3d1",
+  neutral350: "#CCCCCC",
+  neutral400: "#a8a29e",
+  neutral500: "#78716c",
+  neutral600: "#57534e",
+  neutral700: "#44403c",
+  neutral800: "#292524",
+  neutral900: "#1c1917",
+};
+
+export const spacingX = {
+  _2: scale(2),
+  _6: scale(6),
+  _8: scale(8),
+  _10: scale(10),
+  _12: scale(12),
+  _16: scale(16),
+  _20: scale(20),
+  _26: scale(26),
+  _30: scale(30),
+  _36: scale(36),
+  _40: scale(40),
+};
+
+export const spacingY = {
+  _6: verticalScale(6),
+  _8: verticalScale(8),
+  _10: verticalScale(10),
+  _12: verticalScale(12),
+  _16: verticalScale(16),
+  _18: verticalScale(18),
+  _20: verticalScale(20),
+  _26: verticalScale(26),
+  _30: verticalScale(30),
+  _36: verticalScale(36),
+  _40: verticalScale(40),
+  _50: verticalScale(50),
+  _60: verticalScale(60),
+};
+
+export const radius = {
+  _4: verticalScale(4),
+  _6: verticalScale(6),
+  _10: verticalScale(10),
+  _12: verticalScale(12),
+  _16: verticalScale(16),
+  _18: verticalScale(18),
+  _20: verticalScale(20),
+  _30: verticalScale(30),
+  _40: verticalScale(40),
+  _50: verticalScale(50),
+  _60: verticalScale(60),
+  _70: verticalScale(70),
+  _80: verticalScale(80),
+  _90: verticalScale(90),
+  full: 200,
+};
